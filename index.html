@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Apply · Penn EcoVenture Challenge</title>
+<meta name="description" content="Application form for the Penn EcoVenture Challenge, hosted by Penn Climate Ventures. Open to high school and college teams.">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--forest:#1f5fe0;--forest2:#174bb8;--leaf:#dbe8ff;--sun:#9cc3ff;--bg:#f3f6fc;--card:#fff;--ink:#0d1526;--mute:#56627a;--line:#d6deec;--err:#b3261e}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.05;margin:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.bar{background:#fff;border-bottom:1px solid var(--line);padding:0 20px}
+.bar .in{max-width:848px;margin:0 auto;padding:14px 0;display:flex;align-items:center}
+.bar img{height:40px;width:auto;display:block}
+header{background:linear-gradient(160deg,#2a6df4,#1a4fc4);color:#fff;padding:52px 20px 120px;position:relative;overflow:hidden}
+header .in{max-width:848px;margin:0 auto;position:relative;z-index:1}
+header p.k{margin:0 0 14px;color:#cfe0ff;font-weight:600}
+header h1{font-size:clamp(34px,6vw,52px);font-weight:700;max-width:14ch}
+header p.s{margin:18px 0 0;max-width:56ch;color:#e3ecff;font-size:17px}
+header svg{position:absolute;right:-60px;bottom:-40px;width:min(520px,80vw);opacity:.9}
+</style>
+<div class="bar"><div class="in"><a href="./"><img src="logo.png" alt="PCV, Penn Climate Ventures" width="123" height="40"></a></div></div>
+<header>
+  <svg viewBox="0 0 400 260" aria-hidden="true">
+    <circle cx="300" cy="90" r="54" fill="#bcd5ff" opacity=".55"/>
+    <path d="M0 260 L0 190 Q90 130 170 180 T330 150 T400 160 L400 260Z" fill="#4d86f7" opacity=".55"/>
+    <path d="M0 260 L0 225 Q110 180 220 215 T400 200 L400 260Z" fill="#7ea8fb" opacity=".45"/>
+    <g stroke="#ffffff" stroke-width="3" fill="none" stroke-linecap="round">
+      <line x1="120" y1="178" x2="120" y2="100"/><path d="M120 100 l-22 -10 M120 100 l22 -10 M120 100 l0 24"/>
+      <line x1="200" y1="176" x2="200" y2="118"/><path d="M200 118 l-16 -8 M200 118 l16 -8 M200 118 l0 18"/>
+    </g>
+  </svg>
+  <div class="in">
+    <p class="k">Penn Climate Ventures</p>
+    <h1>Apply to the Penn EcoVenture Challenge</h1>
+    <p class="s">Open to high school and college teams with a climate venture idea. Tell us who's on your team, name your project, and upload your submission as a PDF.</p>
+  </div>
+</header>
+
+<style>
+main{max-width:880px;margin:-80px auto 0;padding:0 16px 64px;position:relative;z-index:2}
+form{background:var(--card);border-radius:18px;box-shadow:0 10px 40px rgba(20,50,120,.14);padding:clamp(20px,4vw,40px)}
+fieldset{border:0;padding:0;margin:0 0 34px}
+legend{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:22px;padding:0;margin-bottom:6px}
+.hint{color:var(--mute);margin:0 0 18px;font-size:15px}
+label{display:block;font-weight:500;font-size:15px;margin-bottom:6px}
+.req{color:var(--err)}
+input[type=text],input[type=email],input[type=tel]{width:100%;font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);min-height:46px}
+input:focus-visible,button:focus-visible,.drop:focus-within,.seg label:focus-within{outline:3px solid var(--sun);outline-offset:2px;border-color:var(--forest)}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr))}
+.field{margin-bottom:16px}
+.err{color:var(--err);font-size:14px;margin-top:6px;display:none}
+.bad input,.bad .drop{border-color:var(--err)}
+.bad .err{display:block}
+</style>
+<main>
+<form id="f" novalidate>
+
+<style>
+.member{border:1.5px solid var(--line);border-radius:14px;padding:18px;margin-bottom:14px}
+.member .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;gap:12px}
+.member h3{font-size:17px}
+.tag{font-size:13px;background:var(--leaf);color:var(--forest);padding:3px 10px;border-radius:99px;font-weight:600;margin-left:8px}
+.ghost{background:none;border:0;color:var(--mute);font:inherit;font-size:14px;cursor:pointer;min-height:44px;padding:0 6px;text-decoration:underline}
+.add{display:inline-flex;align-items:center;gap:8px;background:var(--leaf);color:var(--forest);border:0;border-radius:10px;font:600 15px Inter,sans-serif;padding:0 18px;min-height:44px;cursor:pointer}
+.add[disabled]{opacity:.45;cursor:not-allowed}
+</style>
+<fieldset>
+  <legend>Your team</legend>
+  <p class="hint">Add everyone on the team (up to <span id="max"></span>). The first person is the team lead and our main point of contact.</p>
+  <div id="members"></div>
+  <button type="button" class="add" id="addM">+ Add team member</button>
+</fieldset>
+
+<style>
+.seg{display:flex;gap:10px;flex-wrap:wrap}
+.seg label{flex:1 1 160px;margin:0;display:flex;align-items:center;gap:10px;border:1.5px solid var(--line);border-radius:10px;padding:0 16px;min-height:50px;cursor:pointer;font-weight:500}
+.seg input{accent-color:var(--forest);width:18px;height:18px}
+.seg label:has(input:checked){border-color:var(--forest);background:#eef4ff}
+</style>
+<fieldset>
+  <legend>Project &amp; school</legend>
+  <p class="hint">If your team spans more than one school, list the team lead's school.</p>
+  <div class="field" id="w-project">
+    <label for="project">Project name <span class="req">*</span></label>
+    <input type="text" id="project" name="project" maxlength="120" autocomplete="off">
+    <div class="err">Enter your project name.</div>
+  </div>
+  <div class="field" id="w-level">
+    <label id="lvl-l">Your team is in <span class="req">*</span></label>
+    <div class="seg" role="radiogroup" aria-labelledby="lvl-l">
+      <label><input type="radio" name="level" value="High school"> High school</label>
+      <label><input type="radio" name="level" value="College"> College</label>
+    </div>
+    <div class="err">Choose high school or college.</div>
+  </div>
+  <div class="field" id="w-school">
+    <label for="school">School name <span class="req">*</span></label>
+    <input type="text" id="school" name="school" maxlength="150" autocomplete="organization">
+    <div class="err">Enter your school's name.</div>
+  </div>
+</fieldset>
+
+<style>
+.drop{position:relative;border:2px dashed #9db8ea;border-radius:14px;padding:30px 20px;text-align:center;background:#f7faff;transition:background .15s,border-color .15s}
+.drop.over{background:#e8f0ff;border-color:var(--forest)}
+.drop input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%}
+.drop strong{display:block;font-family:"Space Grotesk",sans-serif;font-size:19px;color:var(--forest)}
+.drop span{color:var(--mute);font-size:14px}
+.file{display:none;align-items:center;gap:14px;border:1.5px solid var(--forest);border-radius:14px;padding:14px 16px;background:#eef4ff}
+.file.on{display:flex}
+.file .ic{flex:none;width:40px;height:48px;border-radius:6px;background:var(--forest);color:#fff;display:grid;place-items:center;font:700 12px Inter,sans-serif}
+.file .nm{flex:1;overflow-wrap:anywhere;font-weight:500}
+.file .sz{display:block;color:var(--mute);font-size:13px;font-weight:400}
+</style>
+<fieldset>
+  <legend>Submission PDF</legend>
+  <p class="hint">Upload one PDF, up to <span id="maxmb"></span> MB.</p>
+  <div class="field" id="w-pdf">
+    <div class="drop" id="drop">
+      <input type="file" id="pdf" accept="application/pdf,.pdf" aria-label="Choose your submission PDF">
+      <strong>Drop your PDF here</strong>
+      <span>or click to choose a file</span>
+    </div>
+    <div class="file" id="fileBox">
+      <div class="ic">PDF</div>
+      <div class="nm" id="fileName"></div>
+      <button type="button" class="ghost" id="clearPdf">Replace</button>
+    </div>
+    <div class="err" id="pdfErr">Upload your submission as a PDF.</div>
+  </div>
+</fieldset>
+
+<style>
+.go{width:100%;background:var(--forest);color:#fff;border:0;border-radius:12px;font:700 18px "Space Grotesk",sans-serif;min-height:56px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:12px}
+.go:hover{background:var(--forest2)}
+.go[disabled]{opacity:.7;cursor:progress}
+.spin{width:18px;height:18px;border:2.5px solid rgba(255,255,255,.35);border-top-color:#fff;border-radius:50%;animation:r .8s linear infinite;display:none}
+.go[disabled] .spin{display:block}
+@keyframes r{to{transform:rotate(1turn)}}
+.msg{margin-top:16px;padding:14px 16px;border-radius:10px;display:none;font-size:15px}
+.msg.e{display:block;background:#fdecea;color:var(--err)}
+.msg.w{display:block;background:#fff6dc;color:#6b4e00}
+.fine{color:var(--mute);font-size:13px;margin:14px 0 0;text-align:center}
+</style>
+<button type="submit" class="go" id="go"><span class="spin"></span><span id="goT">Submit application</span></button>
+<div class="msg" id="msg" role="alert"></div>
+<p class="fine">Your team's contact details go only to the Penn Climate Ventures organizing team.</p>
+</form>
+
+<style>
+.done{display:none;background:var(--card);border-radius:18px;box-shadow:0 10px 40px rgba(20,50,120,.14);padding:clamp(28px,5vw,56px);text-align:center}
+.done.on{display:block}
+.done .chk{width:72px;height:72px;border-radius:50%;background:var(--leaf);display:grid;place-items:center;margin:0 auto 20px}
+.done h2{font-size:clamp(28px,4vw,38px);margin-bottom:12px}
+.done p{color:var(--mute);max-width:48ch;margin:0 auto}
+.done .ref{margin-top:18px;font-weight:600;color:var(--forest)}
+</style>
+<section class="done" id="done" aria-live="polite">
+  <div class="chk"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#1f5fe0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+  <h2>Application received</h2>
+  <p>Thanks for applying to the Penn EcoVenture Challenge. Your team lead will hear from us by email.</p>
+  <p class="ref" id="ref"></p>
+</section>
+</main>
+
+<script>
+{
+// ===== Settings =====
+// Paste your Google Apps Script web app URL (ends in /exec) here:
+const ENDPOINT = 'PASTE_YOUR_APPS_SCRIPT_URL_HERE';
+const MAX_MEMBERS = 5;
+const MAX_MB = 10;
+// =====================
+
+const $ = s => document.querySelector(s);
+const membersEl = $('#members'), addBtn = $('#addM');
+$('#max').textContent = MAX_MEMBERS;
+$('#maxmb').textContent = MAX_MB;
+let n = 0, pdfFile = null;
+
+function memberHTML(id, idx){
+  const f = (k, lab, type, ac, err) => `
+    <div class="field" data-w="${k}">
+      <label for="${k}-${id}">${lab} <span class="req">*</span></label>
+      <input type="${type}" id="${k}-${id}" data-k="${k}" autocomplete="${idx===0?ac:'off'}" maxlength="120"${type==='tel'?' inputmode="tel"':''}>
+      <div class="err">${err}</div>
+    </div>`;
+  return `<div class="member" data-id="${id}">
+    <div class="top"><h3>Member ${idx+1}${idx===0?'<span class="tag">Team lead</span>':''}</h3>
+    ${idx===0?'':'<button type="button" class="ghost" data-rm>Remove</button>'}</div>
+    ${f('name','Full name','text','name','Enter a full name.')}
+    <div class="grid">
+      ${f('email','Email','email','email','Enter a valid email address.')}
+      ${f('phone','Phone number','tel','tel','Enter a valid phone number.')}
+    </div></div>`;
+}
+function renumber(){
+  [...membersEl.children].forEach((m,i)=>{
+    m.querySelector('h3').innerHTML = `Member ${i+1}${i===0?'<span class="tag">Team lead</span>':''}`;
+  });
+  addBtn.disabled = membersEl.children.length >= MAX_MEMBERS;
+}
+function addMember(focus){
+  if(membersEl.children.length >= MAX_MEMBERS) return;
+  membersEl.insertAdjacentHTML('beforeend', memberHTML(++n, membersEl.children.length));
+  renumber();
+  if(focus) membersEl.lastElementChild.querySelector('input').focus();
+}
+addBtn.addEventListener('click', ()=>addMember(true));
+membersEl.addEventListener('click', e=>{
+  if(e.target.matches('[data-rm]')){ e.target.closest('.member').remove(); renumber(); addBtn.focus(); }
+});
+addMember(false);
+
+// PDF picking
+const pdfIn = $('#pdf'), drop = $('#drop'), box = $('#fileBox'), wpdf = $('#w-pdf'), pdfErr = $('#pdfErr');
+const fmt = b => b < 1048576 ? (b/1024).toFixed(0)+' KB' : (b/1048576).toFixed(1)+' MB';
+function setPdf(file){
+  wpdf.classList.remove('bad');
+  if(!file) return;
+  const isPdf = file.type === 'application/pdf' || /\.pdf$/i.test(file.name);
+  if(!isPdf){ pdfErr.textContent='That file isn’t a PDF. Export your submission as a PDF and try again.'; wpdf.classList.add('bad'); pdfIn.value=''; return; }
+  if(file.size > MAX_MB*1048576){ pdfErr.textContent=`That PDF is ${fmt(file.size)}. The limit is ${MAX_MB} MB.`; wpdf.classList.add('bad'); pdfIn.value=''; return; }
+  pdfFile = file;
+  const nm = $('#fileName'); nm.textContent = file.name;
+  const sz = document.createElement('span'); sz.className='sz'; sz.textContent = fmt(file.size); nm.appendChild(sz);
+  drop.style.display='none'; box.classList.add('on');
+}
+pdfIn.addEventListener('change', ()=>setPdf(pdfIn.files[0]));
+['dragenter','dragover'].forEach(t=>drop.addEventListener(t,e=>{e.preventDefault();drop.classList.add('over')}));
+['dragleave','drop'].forEach(t=>drop.addEventListener(t,()=>drop.classList.remove('over')));
+drop.addEventListener('drop', e=>{e.preventDefault(); setPdf(e.dataTransfer.files[0]);});
+$('#clearPdf').addEventListener('click', ()=>{ pdfFile=null; pdfIn.value=''; box.classList.remove('on'); drop.style.display=''; pdfIn.click(); });
+
+// Validation
+const emailOk = v => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+const phoneOk = v => /^[+()\-.\s\d]{7,25}$/.test(v) && v.replace(/\D/g,'').length >= 7;
+function mark(w, ok){ w.classList.toggle('bad', !ok); return ok; }
+function validate(){
+  let first = null, ok = true;
+  const flag = (w, good) => { if(!mark(w, good)){ ok=false; first = first || w; } };
+  const members = [...membersEl.children].map(m=>{
+    const v = k => m.querySelector(`[data-k=${k}]`).value.trim();
+    const o = {name:v('name'), email:v('email'), phone:v('phone')};
+    flag(m.querySelector('[data-w=name]'), o.name.length>1);
+    flag(m.querySelector('[data-w=email]'), emailOk(o.email));
+    flag(m.querySelector('[data-w=phone]'), phoneOk(o.phone));
+    return o;
+  });
+  const project = $('#project').value.trim(), school = $('#school').value.trim();
+  const level = (document.querySelector('input[name=level]:checked')||{}).value || '';
+  flag($('#w-project'), !!project);
+  flag($('#w-level'), !!level);
+  flag($('#w-school'), !!school);
+  if(!pdfFile){ pdfErr.textContent='Upload your submission as a PDF.'; }
+  flag(wpdf, !!pdfFile);
+  if(first){ first.scrollIntoView({behavior:'smooth',block:'center'}); const i=first.querySelector('input'); if(i) i.focus({preventScroll:true}); }
+  return ok ? {members, project, level, school} : null;
+}
+document.addEventListener('input', e=>{ const w=e.target.closest('.field'); if(w) w.classList.remove('bad'); });
+document.addEventListener('change', e=>{ const w=e.target.closest('.field'); if(w) w.classList.remove('bad'); });
+
+const readB64 = file => new Promise((res,rej)=>{
+  const r = new FileReader();
+  r.onload = () => res(String(r.result).split(',')[1]);
+  r.onerror = () => rej(new Error('Could not read the PDF.'));
+  r.readAsDataURL(file);
+});
+
+// Submit
+const form = $('#f'), go = $('#go'), goT = $('#goT'), msg = $('#msg');
+form.addEventListener('submit', async e=>{
+  e.preventDefault();
+  msg.className='msg';
+  const data = validate();
+  if(!data) return;
+  if(ENDPOINT.startsWith('PASTE')){
+    msg.className='msg w';
+    msg.textContent='This form isn’t connected to the Google Sheet yet. Paste the Apps Script URL into ENDPOINT in index.html.';
+    return;
+  }
+  go.disabled = true; goT.textContent = 'Uploading…';
+  try{
+    const payload = {...data, pdf:{name:pdfFile.name, size:pdfFile.size, data: await readB64(pdfFile)}};
+    const r = await fetch(ENDPOINT, {method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body: JSON.stringify(payload)});
+    const out = await r.json();
+    if(!out.ok) throw new Error(out.error || 'Something went wrong.');
+    form.style.display='none';
+    $('#ref').textContent = 'Reference: ' + out.id;
+    $('#done').classList.add('on');
+    $('#done').scrollIntoView({behavior:'smooth',block:'center'});
+  }catch(err){
+    msg.className='msg e';
+    msg.textContent = 'We couldn’t submit your application: ' + (err.message || err) + ' Check your connection and try again.';
+    go.disabled = false; goT.textContent = 'Submit application';
+  }
+});
+}
+</script>
+</body>
+</html>
